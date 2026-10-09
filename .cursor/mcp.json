@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "google-ads": {
+      "command": "pipx",
+      "args": [
+        "run",
+        "--spec",
+        "git+https://github.com/googleads/google-ads-mcp.git",
+        "google-ads-mcp"
+      ],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "/Users/mitchellclarke/.config/gcloud/application_default_credentials.json",
+        "GOOGLE_PROJECT_ID": "ad-ops-maintenance-agents",
+        "GOOGLE_CLOUD_PROJECT": "ad-ops-maintenance-agents",
+        "GOOGLE_ADS_DEVELOPER_TOKEN": "q_eR624d7G0B9BTyFjp0pw",
+        "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "8423405897"
+      }
+    },
+    "openclaw": {
+      "url": "http://127.0.0.1:60862/mcp",
+      "alwaysLoad": true,
+      "headers": {
+        "Authorization": "Bearer d77d6457f99cdfde06288dbe69f832bef615f765013bd6afa8ef0b9be2ae56db",
+        "x-openclaw-cli-capture-key": "84334bf0-5bc6-41f4-ab59-7ebcc83683de"
+      },
+      "timeout": 3610000
+    }
+  }
+}

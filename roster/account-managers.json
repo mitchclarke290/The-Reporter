@@ -1,0 +1,30 @@
+{
+  "managers": [
+    {
+      "name": "Michelle",
+      "monthlyDocId": "1J-x2-olJGTWjilJMdezk62vuO7lZb1bwiMInQAzh58s",
+      "biweeklyDocId": "1Uv3qnJE8n3qfqVW3GYE5ufxEqtQ-TgwmNvgwufMzjHY"
+    },
+    {
+      "name": "Lauren M.",
+      "monthlyDocId": "1YQVt8BdzCvGDpkU1D5gYcccVjUlOR7JI_hX_i_j5uCA",
+      "biweeklyDocId": "1U-U7umdtziRXt8rSsYIJNqEYQlec7lDWcaioWbNGpTA"
+    },
+    {
+      "name": "Lauren R.",
+      "monthlyDocId": "1MJ2gVo2mcQSprvIB2Kd7qq7XB1ofhdWEuxYCScJjpxw",
+      "biweeklyDocId": "16pguFlrzNNOhX51YJMzqB5A02PruZf4a9YtEuu0K1Ok"
+    },
+    {
+      "name": "Devin/Gabriella",
+      "aliases": ["Devin", "Gabriella"],
+      "monthlyDocId": "15aJN0LNC70m3fjUZgFnoTkxaUZaLYJOvHX6XnTmRizM",
+      "biweeklyDocId": "1enYj8d76GgX-O1mmWAVPCKsFhPM4zLVsdhbJIWHi7VQ"
+    },
+    {
+      "name": "Samantha",
+      "monthlyDocId": "1xRqldD2XYBtT6rTPXP_FeZZX_RYZMn0ESlwyUzIP73Y",
+      "biweeklyDocId": "1WLJv8-LflZKHre2Z8Xds93QEItZRSCAYQZHx-GKroOg"
+    }
+  ]
+}

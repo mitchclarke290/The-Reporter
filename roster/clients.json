@@ -1,0 +1,194 @@
+{
+  "source": {
+    "spreadsheetId": "1wz-FbmeWVHsGyDL95Xf2qpIWgKhgHkexgPN_xLb4y9g",
+    "sheet": "Sheet1",
+    "range": "A:D",
+    "url": "https://docs.google.com/spreadsheets/d/1wz-FbmeWVHsGyDL95Xf2qpIWgKhgHkexgPN_xLb4y9g/edit?gid=0#gid=0",
+    "importedOn": "2026-10-09"
+  },
+  "googleAdsLoginCustomerId": "5671434588",
+  "rules": {
+    "missingId": "That platform is not running. Do not ask for the id and do not write bullets for it.",
+    "multipleIds": "Compile every id for that platform into one client section.",
+    "metricDepth": "Account and campaign. Do not drop to ad group or ad unless no positive account or campaign metric exists."
+  },
+  "clients": [
+    {
+      "name": "Higgins Hauling",
+      "accountManager": "Samantha",
+      "docManager": "Samantha",
+      "googleCustomerIds": [
+        "5906213248"
+      ],
+      "metaAdAccountIds": [
+        "1141826954733524"
+      ]
+    },
+    {
+      "name": "Waterproofing Pros",
+      "accountManager": "Samantha",
+      "docManager": "Samantha",
+      "googleCustomerIds": [
+        "1173238911"
+      ],
+      "metaAdAccountIds": [
+        "660415213082390"
+      ]
+    },
+    {
+      "name": "Simply Solar",
+      "accountManager": "Samantha",
+      "docManager": "Samantha",
+      "googleCustomerIds": [
+        "6983036531"
+      ],
+      "metaAdAccountIds": [
+        "1150042562669852"
+      ]
+    },
+    {
+      "name": "Ficarro's Collision",
+      "accountManager": "Lauren M.",
+      "docManager": "Lauren M.",
+      "googleCustomerIds": [
+        "2451028129"
+      ],
+      "metaAdAccountIds": [
+        "2698559333823670"
+      ]
+    },
+    {
+      "name": "Island Sport Works",
+      "accountManager": "Lauren M.",
+      "docManager": "Lauren M.",
+      "googleCustomerIds": [
+        "7878236166"
+      ],
+      "metaAdAccountIds": []
+    },
+    {
+      "name": "Radiator Grille Store",
+      "accountManager": "Lauren M.",
+      "docManager": "Lauren M.",
+      "googleCustomerIds": [
+        "4034708842"
+      ],
+      "metaAdAccountIds": [
+        "515404955873939"
+      ]
+    },
+    {
+      "name": "Uncle Mike's",
+      "accountManager": "Lauren M.",
+      "docManager": "Lauren M.",
+      "googleCustomerIds": [
+        "5780708072"
+      ],
+      "metaAdAccountIds": [
+        "974639777112151"
+      ]
+    },
+    {
+      "name": "Eat Clean Bro",
+      "accountManager": "Michelle",
+      "docManager": "Michelle",
+      "googleCustomerIds": [
+        "2837637005"
+      ],
+      "metaAdAccountIds": [
+        "10100936830635952"
+      ]
+    },
+    {
+      "name": "Tacoholics",
+      "accountManager": "Michelle",
+      "docManager": "Michelle",
+      "googleCustomerIds": [
+        "1926632739"
+      ],
+      "metaAdAccountIds": []
+    },
+    {
+      "name": "Jenkinson's Boardwalk",
+      "accountManager": "Michelle",
+      "docManager": "Michelle",
+      "googleCustomerIds": [
+        "6650239393"
+      ],
+      "metaAdAccountIds": [
+        "265752591"
+      ]
+    },
+    {
+      "name": "618",
+      "accountManager": "Devin",
+      "docManager": "Devin/Gabriella",
+      "googleCustomerIds": [
+        "8811760746"
+      ],
+      "metaAdAccountIds": []
+    },
+    {
+      "name": "Penn Jersey Paving",
+      "accountManager": "Devin",
+      "docManager": "Devin/Gabriella",
+      "googleCustomerIds": [
+        "8834472511"
+      ],
+      "metaAdAccountIds": []
+    },
+    {
+      "name": "Auto Image",
+      "accountManager": "Devin",
+      "docManager": "Devin/Gabriella",
+      "googleCustomerIds": [
+        "3442012546"
+      ],
+      "metaAdAccountIds": [
+        "792421050533636",
+        "1219422206571286",
+        "2028558907792338"
+      ]
+    },
+    {
+      "name": "RC Performance",
+      "accountManager": "Devin",
+      "docManager": "Devin/Gabriella",
+      "googleCustomerIds": [
+        "9167999480"
+      ],
+      "metaAdAccountIds": [
+        "3660693583978676"
+      ]
+    },
+    {
+      "name": "Station Athletics",
+      "accountManager": "Devin",
+      "docManager": "Devin/Gabriella",
+      "googleCustomerIds": [
+        "5781106458"
+      ],
+      "metaAdAccountIds": [
+        "2496854543818716"
+      ]
+    },
+    {
+      "name": "Rocco's Steakhouse (Madison, 57th)",
+      "accountManager": "Devin",
+      "docManager": "Devin/Gabriella",
+      "googleCustomerIds": [
+        "5526102045"
+      ],
+      "metaAdAccountIds": []
+    },
+    {
+      "name": "Carpet & Flooring Showroom",
+      "accountManager": "Lauren R.",
+      "docManager": "Lauren R.",
+      "googleCustomerIds": [
+        "2423896504"
+      ],
+      "metaAdAccountIds": []
+    }
+  ]
+}
