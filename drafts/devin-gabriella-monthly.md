@@ -42,9 +42,16 @@
 * AS | PMax | Experienced served as our top conversion driver, producing 72.59 conversions on $1,755.69 in spend ($24.19 cost per acquisition) with a 4.60% CTR across 11,131 impressions.
 * AS | PMax | Inexperienced delivered 39.94 conversions on $1,154.96 in spend ($28.92 cost per acquisition), successfully maintaining a diversified acquisition pipeline across both recreational and novice fitness audiences.
 
+**Meta:**
+
+* Meta retargeting maintained dedicated mid- and bottom-of-funnel touchpoints in September, delivering 52,089 impressions and 493 clicks across $968.50 in spend ($1.96 average CPC), compared to $1,029.10 in August.
+* The AS | Meta | Sales | Retargeting campaign drove 272 direct link clicks and 5 qualified member registrations, re-engaging warm prospects who previously visited high-intent training and program pages.
+* Ad engagement held consistent with a 0.95% CTR, successfully keeping program messaging and trainer highlights top-of-mind across target local feeds.
+
 **Optimizations & Suggestions:**
 
-* For Q4, test refreshing creative assets within the Experienced PMax campaign to focus on pre-holiday fitness commitments, and test shifting a portion of general search testing budget into Experienced PMax where conversion volume and acquisition efficiency are strongest.
+* On Google, test refreshing creative assets within the Experienced PMax campaign to focus on pre-holiday fitness commitments, and test shifting a portion of general search testing budget into Experienced PMax where conversion volume and acquisition efficiency are strongest.
+* On Meta, refresh retargeting video assets with seasonal member success stories and limited-time introductory package offers to elevate link click-through rates and drive direct bottom-of-funnel membership inquiries.
 
 ---
 

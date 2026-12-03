@@ -20,9 +20,16 @@
 * AS | Porsche | PMax was our highest-volume revenue contributor, generating 54.44 conversions and $9,311.25 in conversion value on $2,284.18 in spend (4.08x ROAS). This represented an increase in unit conversion volume over August (51.15 conversions), proving sustained demand across Porsche enthusiast audiences.
 * CL - Performance Max - Corvette delivered the highest channel return, producing $9,884.39 in conversion value on $2,128.77 in spend for a 4.64x ROAS with 21.14 purchases. Additionally, CL - Performance Max - BMW contributed 25.63 conversions and $4,137.87 in conversion value on $1,822.82 in spend (2.27x ROAS).
 
+**Meta:**
+
+* Meta campaigns functioned as a massive commercial revenue engine in September, generating $48,857.19 in purchase value across 193 purchases on $9,638.45 in media spend, delivering an outstanding 5.07x Return on Ad Spend (ROAS). Spend remained disciplined compared to August ($10,030.32), maintaining high visual reach with 569,788 impressions and 17,396 clicks (3.05% CTR).
+* The AS | RGS | Purchase | Corvette campaign generated our strongest engagement and ad volume, capturing 11,499 clicks on $5,221.13 in spend with a dominant 3.87% click-through rate across 297,145 impressions, proving high commercial resonance among Corvette enthusiasts.
+* The AS | RGS | Purchase | Porsche campaign drove 4,116 clicks on $2,934.93 in spend (2.17% CTR), while the BMW purchase campaign contributed 1,781 clicks on $1,482.39 in spend (2.14% CTR), successfully diversifying product sales across European performance vehicle segments.
+
 **Optimizations & Suggestions:**
 
-* Maintain aggressive budget allocation behind the Porsche and Corvette PMax campaigns where ROAS consistently exceeds 4x, while testing refreshed lifestyle imagery and holiday gift positioning on BMW to elevate returns ahead of Q4.
+* On Google, maintain aggressive budget allocation behind the Porsche and Corvette PMax campaigns where ROAS consistently exceeds 4x, while testing refreshed lifestyle imagery and holiday gift positioning on BMW to elevate returns ahead of Q4.
+* On Meta, scale budget incrementally on the top-performing Corvette purchase campaign following its strong 3.87% CTR, and deploy holiday catalog retargeting sequences to convert the 14,000+ link clickers into bottom-of-funnel purchasers.
 
 ---
 
@@ -34,6 +41,13 @@
 * Traffic acquisition efficiency strengthened substantially: average Cost Per Click (CPC) dropped 47.6% from $8.11 in August down to $4.25 in September. At the same time, overall click-through rate improved from 3.39% to 4.35%, indicating that updated ad messaging and keyword relevancy successfully captured active residential homeowner demand.
 * Search volume remained well-balanced across core business lines: our HVAC campaign generated 126 clicks on $499.48 in spend with a 4.46% CTR across 2,826 impressions, while our Cooling campaign captured 109 clicks on $499.42 in spend with a 4.23% CTR across 2,579 impressions, maintaining continuous coverage as the season transitioned.
 
+**Meta:**
+
+* Meta campaigns maintained extensive local market presence in September, delivering 304,987 impressions and 3,640 clicks across $7,478.86 in media investment, compared to $7,809.91 in August. Traffic acquisition was highly cost-effective, maintaining an average CPC of $2.05 across target regional demographics.
+* The TOF - Leads - Instant Forms campaign drove the bulk of ad volume, capturing 2,586 clicks and 192,320 impressions with a strong 1.34% CTR on $5,086.07 in spend, successfully maintaining high brand recall across local residential feeds.
+* The Furnace Trade In & Cash For Clunkers landing page campaign delivered 1,054 clicks on $2,392.79 in spend across 112,667 impressions, driving active traffic to our dedicated promotional landing page ahead of the seasonal heating transition.
+
 **Optimizations & Suggestions:**
 
-* Heading into late autumn, begin shifting budget allocation from Cooling toward dedicated Heating and seasonal HVAC furnace tune-up campaigns to capture early cold-weather demand, while maintaining tight automated bidding caps to protect our efficient ~$4.25 average CPC.
+* On Google, heading into late autumn, begin shifting budget allocation from Cooling toward dedicated Heating and seasonal HVAC furnace tune-up campaigns to capture early cold-weather demand, while maintaining tight automated bidding caps to protect our efficient ~$4.25 average CPC.
+* On Meta, leverage the strong engagement on the Furnace Trade In offer by introducing short-form testimonial videos and seasonal urgency messaging as temperatures fall, funneling engaged social traffic into pre-season furnace tune-up bookings.

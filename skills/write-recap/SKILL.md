@@ -32,7 +32,10 @@ Strictly mirror the recap format from template doc `1J-x2-olJGTWjilJMdezk62vuO7l
 
 ## Metrics
 
-Pull read-only account and campaign totals for the report window and the prior window of the same length. Do not start at ad group or ad. Drop to that level only when the account and its campaigns have no positive metric worth a bullet.
+Pull read-only account and campaign totals for the report window and the prior matching window:
+- **Monthly cycle:** the previous calendar month vs. the month before that (runs on the Friday whose date is 6–14).
+- **Biweekly cycle:** the 1st through the 14th of the current month, compared against the previous 14 days (runs on the Friday whose date is 20–28).
+Do not start at ad group or ad. Drop to that level only when the account and its campaigns have no positive metric worth a bullet.
 
 A blank id means that platform is not running. Skip it. No bullet, no request for the missing id.
 
@@ -40,16 +43,20 @@ When one cell has several ids, pull each account and compile them into the same 
 
 Google Ads (customer ids, login MCC `5671434588`): cost, conversions, conversion value, CPA, ROAS, CTR. Campaign breakdown only to explain a move. Use the Google Ads MCP or the existing Ads client. Do not mutate.
 
+Auto Image is the exception on source and on conversion definition, on both the biweekly and the monthly recap. Use in-platform Google and Meta data, not the Paid Media Leads sheet. Do not report revenue or ROAS. The conversion count to manage and quote is Conversions (by conv. time), which excludes store visits. Report store visits as their own count. Never add the two into one conversion total. Map campaign names to stores by these name tokens: East Brunswick (`east`, `EB`, `EB2`), Brick (`Brick`), Tinton Falls (`tinton`, `TF`), Egg Harbor (`EH`), Sea Girt (`girt`, `SG`).
+
 Meta (ad account ids, token in `~/.openclaw/.env` as `META_ACCESS_TOKEN`): spend, results that match the campaign objective, cost per result, ROAS, CTR. Graph insights only. Do not create or edit ads.
 
 Revenue & ROAS restriction:
-- ONLY report ROAS and revenue / conversion value for **Radiator Grille Store** and **Eat Clean Bro** (via Triplewhale 1P attribution once configured).
+- ONLY report ROAS and revenue / conversion value for **Radiator Grille Store** and **Eat Clean Bro** (via TripleWhale 1P Last Click attribution).
 - For all other clients, revenue tracking is not reliably set up—do NOT report ROAS or revenue/conversion value. Instead, focus on conversions, cost per acquisition (CPA), spend, clicks, impressions, CTR, etc.
 
-Triplewhale (Eat Clean Bro): when pulling metrics from Triplewhale, ONLY use Triplewhale's pixel / first-party data / ad attribution (`pixel_joined` / 1P attribution). Never use platform data passed through Triplewhale (Meta overreporting is severe).
+TripleWhale (Eat Clean Bro): pull from TripleWhale (`pull_triplewhale_ecb.py`, shop `eat-clean-bro-llc.myshopify.com`, key in `~/.openclaw/credentials/triplewhale-eat-clean-bro.key` or `.rtf`). Query `pixel_joined_tvf` for `channel IN ('google-ads', 'facebook-ads')` and `model = 'Last Click'` ONLY (1P data and Last Click only, never in-platform data). Prioritize revenue metrics: net profit, ROAS, revenue, new customer purchases, total purchases, cost per purchase, and AOV—do not report impressions or clicks for ECB.
 
 ## Docs
 
-Look up the manager in `roster/account-managers.json` and use the doc id for this cycle (`monthly` or `biweekly`). Sheet name `Devin` uses the Devin/Gabriella docs. Replace the whole recap with `gog docs write --markdown --replace`. Account: `mitchell@adaptingsocial.com`. Do not append.
+Look up the manager in `~/.openclaw/workspaces/clients/account-managers.json` and use the doc id for this cycle (`monthly` or `biweekly`). Sheet name `Devin` uses the Devin/Gabriella docs. Replace the whole recap with `gog docs write --markdown --replace`. Account: `mitchell@adaptingsocial.com`. Do not append.
+
+Only replace the doc for the cycle in progress. A biweekly run does not edit monthly docs, and a monthly run does not edit biweekly docs.
 
 Group clients by account manager. One replace per manager doc, clients in sheet order.

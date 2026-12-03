@@ -1,3 +1,24 @@
+### **Eat Clean Bro**
+
+**Google:**
+
+* Across September, Google Ads generated $479,468.69 in 1P Last Click revenue (up 2.4% from $468,214.31 in August) and 3,560 total purchases (up 1.6% from 3,505 in August) on $23,225.68 in spend, delivering an exceptional 20.64x Return on Ad Spend (ROAS) and a $134.68 average order value (+0.8% MoM).
+* Despite scaling media investment by 48.4% month-over-month (from $15,655.01 to $23,225.68) at a lean $6.52 cost per purchase, Google expanded total net profit (after $129,455.31 in COGS and ad spend) to $326,787.70—up $825.83 (+0.25%) over August ($325,961.87).
+* New customer acquisition on Google grew 21.3% month-over-month, rising from 155 new customer purchases in August to 188 in September and driving $23,885.48 in new customer revenue (+20.6% over August's $19,798.52).
+
+**Meta:**
+
+* On Meta, disciplining monthly spend by 28.7% from $23,271.11 in August down to $16,597.54 in September lifted 1P Last Click ROAS by 35.9% from 1.67x to 2.27x across 291 total purchases ($37,600.24 in 1P revenue and $129.21 AOV).
+* Cost per purchase improved by 26.5% month-over-month, dropping from $77.57 in August down to $57.04 in September.
+* Most importantly, trimming inefficient upper-funnel spend more than doubled Meta's monthly net profit (+112.8%), which jumped by $5,869.03 from $5,202.78 in August to $11,071.81 in September (after $9,930.89 in COGS and ad spend).
+
+**Optimizations & Suggestions:**
+
+* On Google, leverage the 21.3% surge in new customer purchases and 20.64x 1P ROAS by incrementally uncapping budgets on top-converting search and PMax terms ahead of Q4 meal-prep demand.
+* On Meta, continue reallocating spend away from broad prospecting and into high-intent retargeting and retention sequences—building on the trend seen in early October where Meta 1P ROAS climbed further from 2.27x to 4.80x.
+
+---
+
 ### **Jenkinson’s Boardwalk**
 
 **Google:**

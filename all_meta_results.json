@@ -1,0 +1,5230 @@
+{
+  "Radiator Grille Store": {
+    "act_id": "515404955873939",
+    "sep_account": {
+      "spend": "9638.45",
+      "impressions": "569788",
+      "clicks": "17396",
+      "cpc": "0.554061",
+      "cpm": "16.915853",
+      "ctr": "3.053065",
+      "actions": [
+        {
+          "action_type": "offsite_complete_registration_add_meta_leads",
+          "value": "6"
+        },
+        {
+          "action_type": "web_in_store_purchase",
+          "value": "192"
+        },
+        {
+          "action_type": "omni_purchase",
+          "value": "193"
+        },
+        {
+          "action_type": "link_click",
+          "value": "14228"
+        },
+        {
+          "action_type": "omni_complete_registration",
+          "value": "6"
+        },
+        {
+          "action_type": "initiate_checkout",
+          "value": "472"
+        },
+        {
+          "action_type": "offsite_purchase_add_20_s_calls",
+          "value": "192"
+        },
+        {
+          "action_type": "add_to_cart",
+          "value": "691"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_purchase",
+          "value": "192"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+          "value": "472"
+        },
+        {
+          "action_type": "offsite_initiate_checkout_add_20_s_calls",
+          "value": "472"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_complete_registration",
+          "value": "6"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+          "value": "691"
+        },
+        {
+          "action_type": "post_reaction",
+          "value": "393"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+          "value": "10"
+        },
+        {
+          "action_type": "offsite_content_view_add_20_s_calls",
+          "value": "11299"
+        },
+        {
+          "action_type": "offsite_complete_registration_add_20_s_calls",
+          "value": "6"
+        },
+        {
+          "action_type": "landing_page_view",
+          "value": "11652"
+        },
+        {
+          "action_type": "onsite_web_lead",
+          "value": "31"
+        },
+        {
+          "action_type": "omni_landing_page_view",
+          "value": "11652"
+        },
+        {
+          "action_type": "onsite_conversion.total_messaging_connection",
+          "value": "12"
+        },
+        {
+          "action_type": "onsite_app_purchase",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_unlike",
+          "value": "39"
+        },
+        {
+          "action_type": "post_engagement",
+          "value": "39957"
+        },
+        {
+          "action_type": "like",
+          "value": "22"
+        },
+        {
+          "action_type": "post_interaction_gross",
+          "value": "496"
+        },
+        {
+          "action_type": "comment",
+          "value": "27"
+        },
+        {
+          "action_type": "onsite_web_app_purchase",
+          "value": "193"
+        },
+        {
+          "action_type": "page_engagement",
+          "value": "39979"
+        },
+        {
+          "action_type": "purchase",
+          "value": "192"
+        },
+        {
+          "action_type": "onsite_web_view_content",
+          "value": "11299"
+        },
+        {
+          "action_type": "complete_registration",
+          "value": "6"
+        },
+        {
+          "action_type": "onsite_web_add_to_cart",
+          "value": "691"
+        },
+        {
+          "action_type": "post_interaction_net",
+          "value": "538"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+          "value": "8"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_first_reply",
+          "value": "10"
+        },
+        {
+          "action_type": "onsite_web_app_view_content",
+          "value": "11299"
+        },
+        {
+          "action_type": "post",
+          "value": "29"
+        },
+        {
+          "action_type": "onsite_conversion.post_unsave",
+          "value": "3"
+        },
+        {
+          "action_type": "view_content",
+          "value": "11299"
+        },
+        {
+          "action_type": "onsite_conversion.post_save",
+          "value": "47"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_comment",
+          "value": "27"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+          "value": "4"
+        },
+        {
+          "action_type": "web_app_in_store_purchase",
+          "value": "192"
+        },
+        {
+          "action_type": "onsite_web_app_add_to_cart",
+          "value": "691"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_save",
+          "value": "44"
+        },
+        {
+          "action_type": "onsite_conversion.purchase",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_like",
+          "value": "354"
+        },
+        {
+          "action_type": "onsite_web_initiate_checkout",
+          "value": "472"
+        },
+        {
+          "action_type": "omni_initiated_checkout",
+          "value": "472"
+        },
+        {
+          "action_type": "lead",
+          "value": "31"
+        },
+        {
+          "action_type": "offsite_content_view_add_meta_leads",
+          "value": "11299"
+        },
+        {
+          "action_type": "onsite_web_purchase",
+          "value": "193"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_started_7d",
+          "value": "10"
+        },
+        {
+          "action_type": "offsite_add_to_cart_add_20_s_calls",
+          "value": "691"
+        },
+        {
+          "action_type": "video_view",
+          "value": "25233"
+        },
+        {
+          "action_type": "omni_add_to_cart",
+          "value": "691"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_lead",
+          "value": "31"
+        },
+        {
+          "action_type": "offsite_lead_add_20_s_calls",
+          "value": "31"
+        },
+        {
+          "action_type": "omni_view_content",
+          "value": "11299"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_view_content",
+          "value": "11299"
+        }
+      ],
+      "action_values": [
+        {
+          "action_type": "onsite_web_app_purchase",
+          "value": "48857.19"
+        },
+        {
+          "action_type": "onsite_web_app_add_to_cart",
+          "value": "124220.67"
+        },
+        {
+          "action_type": "onsite_web_add_to_cart",
+          "value": "124220.67"
+        },
+        {
+          "action_type": "omni_initiated_checkout",
+          "value": "123662.83"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_view_content",
+          "value": "5923334.77"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+          "value": "124220.67"
+        },
+        {
+          "action_type": "omni_view_content",
+          "value": "5923334.77"
+        },
+        {
+          "action_type": "onsite_web_initiate_checkout",
+          "value": "123662.83"
+        },
+        {
+          "action_type": "onsite_web_purchase",
+          "value": "48857.19"
+        },
+        {
+          "action_type": "add_to_cart",
+          "value": "124220.67"
+        },
+        {
+          "action_type": "purchase",
+          "value": "48857.19"
+        },
+        {
+          "action_type": "view_content",
+          "value": "5923334.77"
+        },
+        {
+          "action_type": "web_app_in_store_purchase",
+          "value": "4.89"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+          "value": "123662.83"
+        },
+        {
+          "action_type": "onsite_web_view_content",
+          "value": "5923334.77"
+        },
+        {
+          "action_type": "onsite_web_app_view_content",
+          "value": "5923334.77"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_purchase",
+          "value": "48857.19"
+        },
+        {
+          "action_type": "initiate_checkout",
+          "value": "123662.83"
+        },
+        {
+          "action_type": "omni_add_to_cart",
+          "value": "124220.67"
+        },
+        {
+          "action_type": "omni_purchase",
+          "value": "48857.19"
+        },
+        {
+          "action_type": "web_in_store_purchase",
+          "value": "48857.19"
+        }
+      ],
+      "date_start": "2026-09-01",
+      "date_stop": "2026-09-30"
+    },
+    "sep_campaigns": [
+      {
+        "campaign_name": "AS | RGS | Purchase | Corvette",
+        "spend": "5221.13",
+        "impressions": "297145",
+        "clicks": "11499",
+        "ctr": "3.869828",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "5"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "85"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "86"
+          },
+          {
+            "action_type": "link_click",
+            "value": "10302"
+          },
+          {
+            "action_type": "omni_complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "217"
+          },
+          {
+            "action_type": "offsite_purchase_add_20_s_calls",
+            "value": "85"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "352"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "85"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "217"
+          },
+          {
+            "action_type": "offsite_initiate_checkout_add_20_s_calls",
+            "value": "217"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "352"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "159"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+            "value": "6"
+          },
+          {
+            "action_type": "offsite_content_view_add_20_s_calls",
+            "value": "7831"
+          },
+          {
+            "action_type": "offsite_complete_registration_add_20_s_calls",
+            "value": "5"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "8430"
+          },
+          {
+            "action_type": "onsite_web_lead",
+            "value": "18"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "8430"
+          },
+          {
+            "action_type": "onsite_conversion.total_messaging_connection",
+            "value": "8"
+          },
+          {
+            "action_type": "onsite_app_purchase",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "18"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "25282"
+          },
+          {
+            "action_type": "like",
+            "value": "13"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "197"
+          },
+          {
+            "action_type": "comment",
+            "value": "8"
+          },
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "86"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "25295"
+          },
+          {
+            "action_type": "purchase",
+            "value": "85"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "7831"
+          },
+          {
+            "action_type": "complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "352"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "215"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+            "value": "4"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_first_reply",
+            "value": "6"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "7831"
+          },
+          {
+            "action_type": "post",
+            "value": "11"
+          },
+          {
+            "action_type": "view_content",
+            "value": "7831"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "19"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "8"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+            "value": "1"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "85"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "352"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "19"
+          },
+          {
+            "action_type": "onsite_conversion.purchase",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "141"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "217"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "217"
+          },
+          {
+            "action_type": "lead",
+            "value": "18"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "7831"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "86"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_started_7d",
+            "value": "6"
+          },
+          {
+            "action_type": "offsite_add_to_cart_add_20_s_calls",
+            "value": "352"
+          },
+          {
+            "action_type": "video_view",
+            "value": "14783"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "352"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_lead",
+            "value": "18"
+          },
+          {
+            "action_type": "offsite_lead_add_20_s_calls",
+            "value": "18"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "7831"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "7831"
+          }
+        ],
+        "action_values": [
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "30177.6"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "88925.53"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "88925.53"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "93259.93"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "4951037.08"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "88925.53"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "4951037.08"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "93259.93"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "30177.6"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "88925.53"
+          },
+          {
+            "action_type": "purchase",
+            "value": "30177.6"
+          },
+          {
+            "action_type": "view_content",
+            "value": "4951037.08"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "3.02"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "93259.93"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "4951037.08"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "4951037.08"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "30177.6"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "93259.93"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "88925.53"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "30177.6"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "30177.6"
+          }
+        ],
+        "date_start": "2026-09-01",
+        "date_stop": "2026-09-30"
+      },
+      {
+        "campaign_name": "AS | RGS | Purchase | Porsche",
+        "spend": "2934.93",
+        "impressions": "189297",
+        "clicks": "4116",
+        "ctr": "2.174361",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "1"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "71"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "71"
+          },
+          {
+            "action_type": "link_click",
+            "value": "2740"
+          },
+          {
+            "action_type": "omni_complete_registration",
+            "value": "1"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "166"
+          },
+          {
+            "action_type": "offsite_purchase_add_20_s_calls",
+            "value": "71"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "233"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "71"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "166"
+          },
+          {
+            "action_type": "offsite_initiate_checkout_add_20_s_calls",
+            "value": "166"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_complete_registration",
+            "value": "1"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "233"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "160"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+            "value": "3"
+          },
+          {
+            "action_type": "offsite_content_view_add_20_s_calls",
+            "value": "2662"
+          },
+          {
+            "action_type": "offsite_complete_registration_add_20_s_calls",
+            "value": "1"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "2413"
+          },
+          {
+            "action_type": "onsite_web_lead",
+            "value": "9"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "2413"
+          },
+          {
+            "action_type": "onsite_conversion.total_messaging_connection",
+            "value": "3"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "10"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "2944"
+          },
+          {
+            "action_type": "like",
+            "value": "8"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "200"
+          },
+          {
+            "action_type": "comment",
+            "value": "13"
+          },
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "71"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "2952"
+          },
+          {
+            "action_type": "purchase",
+            "value": "71"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "2662"
+          },
+          {
+            "action_type": "complete_registration",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "233"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "211"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+            "value": "3"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_first_reply",
+            "value": "3"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "2662"
+          },
+          {
+            "action_type": "post",
+            "value": "10"
+          },
+          {
+            "action_type": "onsite_conversion.post_unsave",
+            "value": "1"
+          },
+          {
+            "action_type": "view_content",
+            "value": "2662"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "17"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "13"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+            "value": "2"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "71"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "233"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "16"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "150"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "166"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "166"
+          },
+          {
+            "action_type": "lead",
+            "value": "9"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "2662"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "71"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_started_7d",
+            "value": "3"
+          },
+          {
+            "action_type": "offsite_add_to_cart_add_20_s_calls",
+            "value": "233"
+          },
+          {
+            "action_type": "video_view",
+            "value": "4"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "233"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_lead",
+            "value": "9"
+          },
+          {
+            "action_type": "offsite_lead_add_20_s_calls",
+            "value": "9"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "2662"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "2662"
+          }
+        ],
+        "action_values": [
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "13076.08"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "26305.39"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "26305.39"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "20767.99"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "496714.92"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "26305.39"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "496714.92"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "20767.99"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "13076.08"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "26305.39"
+          },
+          {
+            "action_type": "purchase",
+            "value": "13076.08"
+          },
+          {
+            "action_type": "view_content",
+            "value": "496714.92"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "1.31"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "20767.99"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "496714.92"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "496714.92"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "13076.08"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "20767.99"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "26305.39"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "13076.08"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "13076.08"
+          }
+        ],
+        "date_start": "2026-09-01",
+        "date_stop": "2026-09-30"
+      },
+      {
+        "campaign_name": "AS | RGS | Purchase | BMW",
+        "spend": "1482.39",
+        "impressions": "83346",
+        "clicks": "1781",
+        "ctr": "2.136875",
+        "actions": [
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "36"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "36"
+          },
+          {
+            "action_type": "link_click",
+            "value": "1186"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "89"
+          },
+          {
+            "action_type": "offsite_purchase_add_20_s_calls",
+            "value": "36"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "106"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "36"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "89"
+          },
+          {
+            "action_type": "offsite_initiate_checkout_add_20_s_calls",
+            "value": "89"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "106"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "74"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+            "value": "1"
+          },
+          {
+            "action_type": "offsite_content_view_add_20_s_calls",
+            "value": "806"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "809"
+          },
+          {
+            "action_type": "onsite_web_lead",
+            "value": "4"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "809"
+          },
+          {
+            "action_type": "onsite_conversion.total_messaging_connection",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "11"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "11731"
+          },
+          {
+            "action_type": "like",
+            "value": "1"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "99"
+          },
+          {
+            "action_type": "comment",
+            "value": "6"
+          },
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "36"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "11732"
+          },
+          {
+            "action_type": "purchase",
+            "value": "36"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "806"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "106"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "112"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_first_reply",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "806"
+          },
+          {
+            "action_type": "post",
+            "value": "8"
+          },
+          {
+            "action_type": "onsite_conversion.post_unsave",
+            "value": "2"
+          },
+          {
+            "action_type": "view_content",
+            "value": "806"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "11"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "6"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+            "value": "1"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "36"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "106"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "9"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "63"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "89"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "89"
+          },
+          {
+            "action_type": "lead",
+            "value": "4"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "806"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "36"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_started_7d",
+            "value": "1"
+          },
+          {
+            "action_type": "offsite_add_to_cart_add_20_s_calls",
+            "value": "106"
+          },
+          {
+            "action_type": "video_view",
+            "value": "10446"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "106"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_lead",
+            "value": "4"
+          },
+          {
+            "action_type": "offsite_lead_add_20_s_calls",
+            "value": "4"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "806"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "806"
+          }
+        ],
+        "action_values": [
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "5603.51"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "8989.75"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "8989.75"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "9634.91"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "475582.77"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "8989.75"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "475582.77"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "9634.91"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "5603.51"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "8989.75"
+          },
+          {
+            "action_type": "purchase",
+            "value": "5603.51"
+          },
+          {
+            "action_type": "view_content",
+            "value": "475582.77"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "0.56"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "9634.91"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "475582.77"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "475582.77"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "5603.51"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "9634.91"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "8989.75"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "5603.51"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "5603.51"
+          }
+        ],
+        "date_start": "2026-09-01",
+        "date_stop": "2026-09-30"
+      }
+    ],
+    "aug_account": {
+      "spend": "10030.32",
+      "impressions": "650495",
+      "clicks": "23286",
+      "cpc": "0.430745",
+      "cpm": "15.419519",
+      "ctr": "3.579735",
+      "actions": [
+        {
+          "action_type": "offsite_complete_registration_add_meta_leads",
+          "value": "10"
+        },
+        {
+          "action_type": "web_in_store_purchase",
+          "value": "165"
+        },
+        {
+          "action_type": "omni_purchase",
+          "value": "166"
+        },
+        {
+          "action_type": "link_click",
+          "value": "19747"
+        },
+        {
+          "action_type": "omni_complete_registration",
+          "value": "10"
+        },
+        {
+          "action_type": "initiate_checkout",
+          "value": "444"
+        },
+        {
+          "action_type": "offsite_purchase_add_20_s_calls",
+          "value": "165"
+        },
+        {
+          "action_type": "add_to_cart",
+          "value": "678"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_purchase",
+          "value": "165"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+          "value": "444"
+        },
+        {
+          "action_type": "offsite_initiate_checkout_add_20_s_calls",
+          "value": "444"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_complete_registration",
+          "value": "10"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+          "value": "678"
+        },
+        {
+          "action_type": "post_reaction",
+          "value": "598"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+          "value": "11"
+        },
+        {
+          "action_type": "offsite_content_view_add_20_s_calls",
+          "value": "14730"
+        },
+        {
+          "action_type": "offsite_complete_registration_add_20_s_calls",
+          "value": "10"
+        },
+        {
+          "action_type": "landing_page_view",
+          "value": "16513"
+        },
+        {
+          "action_type": "onsite_web_lead",
+          "value": "17"
+        },
+        {
+          "action_type": "omni_landing_page_view",
+          "value": "16513"
+        },
+        {
+          "action_type": "onsite_conversion.total_messaging_connection",
+          "value": "16"
+        },
+        {
+          "action_type": "onsite_app_purchase",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_unlike",
+          "value": "55"
+        },
+        {
+          "action_type": "post_engagement",
+          "value": "44075"
+        },
+        {
+          "action_type": "like",
+          "value": "27"
+        },
+        {
+          "action_type": "post_interaction_gross",
+          "value": "721"
+        },
+        {
+          "action_type": "comment",
+          "value": "25"
+        },
+        {
+          "action_type": "onsite_web_app_purchase",
+          "value": "166"
+        },
+        {
+          "action_type": "page_engagement",
+          "value": "44102"
+        },
+        {
+          "action_type": "purchase",
+          "value": "165"
+        },
+        {
+          "action_type": "onsite_web_view_content",
+          "value": "14730"
+        },
+        {
+          "action_type": "complete_registration",
+          "value": "10"
+        },
+        {
+          "action_type": "onsite_web_add_to_cart",
+          "value": "678"
+        },
+        {
+          "action_type": "post_interaction_net",
+          "value": "778"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+          "value": "9"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_first_reply",
+          "value": "10"
+        },
+        {
+          "action_type": "onsite_web_app_view_content",
+          "value": "14730"
+        },
+        {
+          "action_type": "post",
+          "value": "33"
+        },
+        {
+          "action_type": "onsite_conversion.post_unsave",
+          "value": "2"
+        },
+        {
+          "action_type": "view_content",
+          "value": "14730"
+        },
+        {
+          "action_type": "onsite_conversion.post_save",
+          "value": "65"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_comment",
+          "value": "25"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+          "value": "5"
+        },
+        {
+          "action_type": "web_app_in_store_purchase",
+          "value": "165"
+        },
+        {
+          "action_type": "onsite_web_app_add_to_cart",
+          "value": "678"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_save",
+          "value": "63"
+        },
+        {
+          "action_type": "onsite_conversion.purchase",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_like",
+          "value": "543"
+        },
+        {
+          "action_type": "onsite_web_initiate_checkout",
+          "value": "444"
+        },
+        {
+          "action_type": "omni_initiated_checkout",
+          "value": "444"
+        },
+        {
+          "action_type": "lead",
+          "value": "17"
+        },
+        {
+          "action_type": "offsite_content_view_add_meta_leads",
+          "value": "14730"
+        },
+        {
+          "action_type": "onsite_web_purchase",
+          "value": "166"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_started_7d",
+          "value": "15"
+        },
+        {
+          "action_type": "offsite_add_to_cart_add_20_s_calls",
+          "value": "678"
+        },
+        {
+          "action_type": "video_view",
+          "value": "23607"
+        },
+        {
+          "action_type": "omni_add_to_cart",
+          "value": "678"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_lead",
+          "value": "17"
+        },
+        {
+          "action_type": "offsite_lead_add_20_s_calls",
+          "value": "17"
+        },
+        {
+          "action_type": "omni_view_content",
+          "value": "14730"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_view_content",
+          "value": "14730"
+        }
+      ],
+      "action_values": [
+        {
+          "action_type": "onsite_web_app_purchase",
+          "value": "47745.03"
+        },
+        {
+          "action_type": "onsite_web_app_add_to_cart",
+          "value": "119734.41"
+        },
+        {
+          "action_type": "onsite_web_add_to_cart",
+          "value": "119734.41"
+        },
+        {
+          "action_type": "omni_initiated_checkout",
+          "value": "86091.37"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_view_content",
+          "value": "8092266.22"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+          "value": "119734.41"
+        },
+        {
+          "action_type": "omni_view_content",
+          "value": "8092266.22"
+        },
+        {
+          "action_type": "onsite_web_initiate_checkout",
+          "value": "86091.37"
+        },
+        {
+          "action_type": "onsite_web_purchase",
+          "value": "47745.03"
+        },
+        {
+          "action_type": "add_to_cart",
+          "value": "119734.41"
+        },
+        {
+          "action_type": "purchase",
+          "value": "47745.03"
+        },
+        {
+          "action_type": "view_content",
+          "value": "8092266.22"
+        },
+        {
+          "action_type": "web_app_in_store_purchase",
+          "value": "4.77"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+          "value": "86091.37"
+        },
+        {
+          "action_type": "onsite_web_view_content",
+          "value": "8092266.22"
+        },
+        {
+          "action_type": "onsite_web_app_view_content",
+          "value": "8092266.22"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_purchase",
+          "value": "47745.03"
+        },
+        {
+          "action_type": "initiate_checkout",
+          "value": "86091.37"
+        },
+        {
+          "action_type": "omni_add_to_cart",
+          "value": "119734.41"
+        },
+        {
+          "action_type": "omni_purchase",
+          "value": "47745.03"
+        },
+        {
+          "action_type": "web_in_store_purchase",
+          "value": "47745.03"
+        }
+      ],
+      "date_start": "2026-08-01",
+      "date_stop": "2026-08-31"
+    },
+    "aug_campaigns": [
+      {
+        "campaign_name": "AS | RGS | Purchase | Corvette",
+        "spend": "5431.12",
+        "impressions": "350967",
+        "clicks": "15993",
+        "ctr": "4.556839",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "5"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "80"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "81"
+          },
+          {
+            "action_type": "link_click",
+            "value": "14960"
+          },
+          {
+            "action_type": "omni_complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "209"
+          },
+          {
+            "action_type": "offsite_purchase_add_20_s_calls",
+            "value": "80"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "362"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "80"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "209"
+          },
+          {
+            "action_type": "offsite_initiate_checkout_add_20_s_calls",
+            "value": "209"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "362"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "282"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+            "value": "5"
+          },
+          {
+            "action_type": "offsite_content_view_add_20_s_calls",
+            "value": "10795"
+          },
+          {
+            "action_type": "offsite_complete_registration_add_20_s_calls",
+            "value": "5"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "12520"
+          },
+          {
+            "action_type": "onsite_web_lead",
+            "value": "13"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "12520"
+          },
+          {
+            "action_type": "onsite_conversion.total_messaging_connection",
+            "value": "10"
+          },
+          {
+            "action_type": "onsite_app_purchase",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "18"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "28297"
+          },
+          {
+            "action_type": "like",
+            "value": "16"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "338"
+          },
+          {
+            "action_type": "comment",
+            "value": "14"
+          },
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "81"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "28313"
+          },
+          {
+            "action_type": "purchase",
+            "value": "80"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "10795"
+          },
+          {
+            "action_type": "complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "362"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "358"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+            "value": "5"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_first_reply",
+            "value": "5"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "10795"
+          },
+          {
+            "action_type": "post",
+            "value": "13"
+          },
+          {
+            "action_type": "onsite_conversion.post_unsave",
+            "value": "2"
+          },
+          {
+            "action_type": "view_content",
+            "value": "10795"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "29"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "14"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+            "value": "3"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "80"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "362"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "27"
+          },
+          {
+            "action_type": "onsite_conversion.purchase",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "264"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "209"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "209"
+          },
+          {
+            "action_type": "lead",
+            "value": "13"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "10795"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "81"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_started_7d",
+            "value": "8"
+          },
+          {
+            "action_type": "offsite_add_to_cart_add_20_s_calls",
+            "value": "362"
+          },
+          {
+            "action_type": "video_view",
+            "value": "12999"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "362"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_lead",
+            "value": "13"
+          },
+          {
+            "action_type": "offsite_lead_add_20_s_calls",
+            "value": "13"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "10795"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "10795"
+          }
+        ],
+        "action_values": [
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "29897.09"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "79239.77"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "79239.77"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "56156.02"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "6915404.42"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "79239.77"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "6915404.42"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "56156.02"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "29897.09"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "79239.77"
+          },
+          {
+            "action_type": "purchase",
+            "value": "29897.09"
+          },
+          {
+            "action_type": "view_content",
+            "value": "6915404.42"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "2.99"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "56156.02"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "6915404.42"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "6915404.42"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "29897.09"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "56156.02"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "79239.77"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "29897.09"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "29897.09"
+          }
+        ],
+        "date_start": "2026-08-01",
+        "date_stop": "2026-08-31"
+      },
+      {
+        "campaign_name": "AS | RGS | Purchase | Porsche",
+        "spend": "3046.04",
+        "impressions": "201778",
+        "clicks": "5085",
+        "ctr": "2.520096",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "3"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "54"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "54"
+          },
+          {
+            "action_type": "link_click",
+            "value": "3300"
+          },
+          {
+            "action_type": "omni_complete_registration",
+            "value": "3"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "159"
+          },
+          {
+            "action_type": "offsite_purchase_add_20_s_calls",
+            "value": "54"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "229"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "54"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "159"
+          },
+          {
+            "action_type": "offsite_initiate_checkout_add_20_s_calls",
+            "value": "159"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_complete_registration",
+            "value": "3"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "229"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "215"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+            "value": "2"
+          },
+          {
+            "action_type": "offsite_content_view_add_20_s_calls",
+            "value": "2808"
+          },
+          {
+            "action_type": "offsite_complete_registration_add_20_s_calls",
+            "value": "3"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "2911"
+          },
+          {
+            "action_type": "onsite_web_lead",
+            "value": "2"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "2911"
+          },
+          {
+            "action_type": "onsite_conversion.total_messaging_connection",
+            "value": "3"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "27"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "3538"
+          },
+          {
+            "action_type": "like",
+            "value": "8"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "238"
+          },
+          {
+            "action_type": "comment",
+            "value": "4"
+          },
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "54"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "3546"
+          },
+          {
+            "action_type": "purchase",
+            "value": "54"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "2808"
+          },
+          {
+            "action_type": "complete_registration",
+            "value": "3"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "229"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "265"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_first_reply",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "2808"
+          },
+          {
+            "action_type": "post",
+            "value": "3"
+          },
+          {
+            "action_type": "view_content",
+            "value": "2808"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "16"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "4"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+            "value": "1"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "54"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "229"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "16"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "188"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "159"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "159"
+          },
+          {
+            "action_type": "lead",
+            "value": "2"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "2808"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "54"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_started_7d",
+            "value": "4"
+          },
+          {
+            "action_type": "offsite_add_to_cart_add_20_s_calls",
+            "value": "229"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "229"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_lead",
+            "value": "2"
+          },
+          {
+            "action_type": "offsite_lead_add_20_s_calls",
+            "value": "2"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "2808"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "2808"
+          }
+        ],
+        "action_values": [
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "11941.25"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "24821.05"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "24821.05"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "22202.83"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "552085.19"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "24821.05"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "552085.19"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "22202.83"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "11941.25"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "24821.05"
+          },
+          {
+            "action_type": "purchase",
+            "value": "11941.25"
+          },
+          {
+            "action_type": "view_content",
+            "value": "552085.19"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "1.19"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "22202.83"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "552085.19"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "552085.19"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "11941.25"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "22202.83"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "24821.05"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "11941.25"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "11941.25"
+          }
+        ],
+        "date_start": "2026-08-01",
+        "date_stop": "2026-08-31"
+      },
+      {
+        "campaign_name": "AS | RGS | Purchase | BMW",
+        "spend": "1553.16",
+        "impressions": "97750",
+        "clicks": "2208",
+        "ctr": "2.258824",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "2"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "31"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "31"
+          },
+          {
+            "action_type": "link_click",
+            "value": "1487"
+          },
+          {
+            "action_type": "omni_complete_registration",
+            "value": "2"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "76"
+          },
+          {
+            "action_type": "offsite_purchase_add_20_s_calls",
+            "value": "31"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "87"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "31"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "76"
+          },
+          {
+            "action_type": "offsite_initiate_checkout_add_20_s_calls",
+            "value": "76"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_complete_registration",
+            "value": "2"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "87"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "101"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+            "value": "4"
+          },
+          {
+            "action_type": "offsite_content_view_add_20_s_calls",
+            "value": "1127"
+          },
+          {
+            "action_type": "offsite_complete_registration_add_20_s_calls",
+            "value": "2"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "1082"
+          },
+          {
+            "action_type": "onsite_web_lead",
+            "value": "2"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "1082"
+          },
+          {
+            "action_type": "onsite_conversion.total_messaging_connection",
+            "value": "3"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "10"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "12240"
+          },
+          {
+            "action_type": "like",
+            "value": "3"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "145"
+          },
+          {
+            "action_type": "comment",
+            "value": "7"
+          },
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "31"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "12243"
+          },
+          {
+            "action_type": "purchase",
+            "value": "31"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "1127"
+          },
+          {
+            "action_type": "complete_registration",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "87"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "155"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_first_reply",
+            "value": "3"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "1127"
+          },
+          {
+            "action_type": "post",
+            "value": "17"
+          },
+          {
+            "action_type": "view_content",
+            "value": "1127"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "20"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "7"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+            "value": "1"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "31"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "87"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "20"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "91"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "76"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "76"
+          },
+          {
+            "action_type": "lead",
+            "value": "2"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "1127"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "31"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_started_7d",
+            "value": "3"
+          },
+          {
+            "action_type": "offsite_add_to_cart_add_20_s_calls",
+            "value": "87"
+          },
+          {
+            "action_type": "video_view",
+            "value": "10608"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "87"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_lead",
+            "value": "2"
+          },
+          {
+            "action_type": "offsite_lead_add_20_s_calls",
+            "value": "2"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "1127"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "1127"
+          }
+        ],
+        "action_values": [
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "5906.69"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "15673.58"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "15673.58"
+          },
+          {
+            "action_type": "omni_initiated_checkout",
+            "value": "7732.52"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_view_content",
+            "value": "624776.61"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "15673.58"
+          },
+          {
+            "action_type": "omni_view_content",
+            "value": "624776.61"
+          },
+          {
+            "action_type": "onsite_web_initiate_checkout",
+            "value": "7732.52"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "5906.69"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "15673.58"
+          },
+          {
+            "action_type": "purchase",
+            "value": "5906.69"
+          },
+          {
+            "action_type": "view_content",
+            "value": "624776.61"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "0.59"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+            "value": "7732.52"
+          },
+          {
+            "action_type": "onsite_web_view_content",
+            "value": "624776.61"
+          },
+          {
+            "action_type": "onsite_web_app_view_content",
+            "value": "624776.61"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "5906.69"
+          },
+          {
+            "action_type": "initiate_checkout",
+            "value": "7732.52"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "15673.58"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "5906.69"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "5906.69"
+          }
+        ],
+        "date_start": "2026-08-01",
+        "date_stop": "2026-08-31"
+      }
+    ]
+  },
+  "Uncle Mikes": {
+    "act_id": "974639777112151",
+    "sep_account": {
+      "spend": "7478.86",
+      "impressions": "304987",
+      "clicks": "3640",
+      "cpc": "2.054632",
+      "cpm": "24.521898",
+      "ctr": "1.193493",
+      "actions": [
+        {
+          "action_type": "onsite_conversion.lead",
+          "value": "1"
+        },
+        {
+          "action_type": "offsite_complete_registration_add_meta_leads",
+          "value": "228"
+        },
+        {
+          "action_type": "link_click",
+          "value": "3026"
+        },
+        {
+          "action_type": "offsite_search_add_meta_leads",
+          "value": "228"
+        },
+        {
+          "action_type": "post_reaction",
+          "value": "122"
+        },
+        {
+          "action_type": "landing_page_view",
+          "value": "68"
+        },
+        {
+          "action_type": "onsite_web_lead",
+          "value": "1"
+        },
+        {
+          "action_type": "omni_landing_page_view",
+          "value": "68"
+        },
+        {
+          "action_type": "onsite_conversion.post_unlike",
+          "value": "8"
+        },
+        {
+          "action_type": "post_engagement",
+          "value": "3740"
+        },
+        {
+          "action_type": "like",
+          "value": "1"
+        },
+        {
+          "action_type": "post_interaction_gross",
+          "value": "150"
+        },
+        {
+          "action_type": "comment",
+          "value": "4"
+        },
+        {
+          "action_type": "page_engagement",
+          "value": "3741"
+        },
+        {
+          "action_type": "post_interaction_net",
+          "value": "159"
+        },
+        {
+          "action_type": "post",
+          "value": "12"
+        },
+        {
+          "action_type": "onsite_conversion.post_unsave",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_save",
+          "value": "12"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_comment",
+          "value": "4"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_save",
+          "value": "11"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_like",
+          "value": "114"
+        },
+        {
+          "action_type": "lead",
+          "value": "228"
+        },
+        {
+          "action_type": "offsite_content_view_add_meta_leads",
+          "value": "228"
+        },
+        {
+          "action_type": "onsite_conversion.lead_grouped",
+          "value": "228"
+        },
+        {
+          "action_type": "video_view",
+          "value": "564"
+        }
+      ],
+      "date_start": "2026-09-01",
+      "date_stop": "2026-09-30"
+    },
+    "sep_campaigns": [
+      {
+        "campaign_name": "TOF - Leads - Instant Forms",
+        "spend": "5086.07",
+        "impressions": "192320",
+        "clicks": "2586",
+        "ctr": "1.344634",
+        "actions": [
+          {
+            "action_type": "onsite_conversion.lead",
+            "value": "1"
+          },
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "174"
+          },
+          {
+            "action_type": "link_click",
+            "value": "2118"
+          },
+          {
+            "action_type": "offsite_search_add_meta_leads",
+            "value": "174"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "89"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "63"
+          },
+          {
+            "action_type": "onsite_web_lead",
+            "value": "1"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "63"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "4"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "2778"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "115"
+          },
+          {
+            "action_type": "comment",
+            "value": "4"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "2778"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "120"
+          },
+          {
+            "action_type": "post",
+            "value": "12"
+          },
+          {
+            "action_type": "onsite_conversion.post_unsave",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "10"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "4"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "9"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "85"
+          },
+          {
+            "action_type": "lead",
+            "value": "174"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "174"
+          },
+          {
+            "action_type": "onsite_conversion.lead_grouped",
+            "value": "174"
+          },
+          {
+            "action_type": "video_view",
+            "value": "545"
+          }
+        ],
+        "date_start": "2026-09-01",
+        "date_stop": "2026-09-30"
+      },
+      {
+        "campaign_name": "[Conversions] Old LP | Furnace Trade In & Cash For Clunkers  | TypeForm LP | 2026/1/8 - Copy",
+        "spend": "2392.79",
+        "impressions": "112667",
+        "clicks": "1054",
+        "ctr": "0.9355",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "54"
+          },
+          {
+            "action_type": "link_click",
+            "value": "908"
+          },
+          {
+            "action_type": "offsite_search_add_meta_leads",
+            "value": "54"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "33"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "5"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "5"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "4"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "962"
+          },
+          {
+            "action_type": "like",
+            "value": "1"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "35"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "963"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "39"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "29"
+          },
+          {
+            "action_type": "lead",
+            "value": "54"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "54"
+          },
+          {
+            "action_type": "onsite_conversion.lead_grouped",
+            "value": "54"
+          },
+          {
+            "action_type": "video_view",
+            "value": "19"
+          }
+        ],
+        "date_start": "2026-09-01",
+        "date_stop": "2026-09-30"
+      }
+    ],
+    "aug_account": {
+      "spend": "7809.91",
+      "impressions": "290270",
+      "clicks": "4240",
+      "cpc": "1.84196",
+      "cpm": "26.905674",
+      "ctr": "1.460709",
+      "actions": [
+        {
+          "action_type": "offsite_complete_registration_add_meta_leads",
+          "value": "176"
+        },
+        {
+          "action_type": "link_click",
+          "value": "3517"
+        },
+        {
+          "action_type": "offsite_search_add_meta_leads",
+          "value": "176"
+        },
+        {
+          "action_type": "post_reaction",
+          "value": "126"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+          "value": "1"
+        },
+        {
+          "action_type": "landing_page_view",
+          "value": "67"
+        },
+        {
+          "action_type": "omni_landing_page_view",
+          "value": "67"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_block",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.total_messaging_connection",
+          "value": "2"
+        },
+        {
+          "action_type": "onsite_conversion.post_unlike",
+          "value": "8"
+        },
+        {
+          "action_type": "post_engagement",
+          "value": "3711"
+        },
+        {
+          "action_type": "like",
+          "value": "2"
+        },
+        {
+          "action_type": "post_interaction_gross",
+          "value": "157"
+        },
+        {
+          "action_type": "comment",
+          "value": "5"
+        },
+        {
+          "action_type": "page_engagement",
+          "value": "3713"
+        },
+        {
+          "action_type": "post_interaction_net",
+          "value": "165"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_first_reply",
+          "value": "2"
+        },
+        {
+          "action_type": "post",
+          "value": "14"
+        },
+        {
+          "action_type": "onsite_conversion.post_save",
+          "value": "12"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_comment",
+          "value": "5"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_save",
+          "value": "12"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_like",
+          "value": "118"
+        },
+        {
+          "action_type": "lead",
+          "value": "176"
+        },
+        {
+          "action_type": "offsite_content_view_add_meta_leads",
+          "value": "176"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_started_7d",
+          "value": "2"
+        },
+        {
+          "action_type": "onsite_conversion.lead_grouped",
+          "value": "176"
+        },
+        {
+          "action_type": "video_view",
+          "value": "37"
+        }
+      ],
+      "date_start": "2026-08-01",
+      "date_stop": "2026-08-31"
+    },
+    "aug_campaigns": [
+      {
+        "campaign_name": "TOF - Leads - Instant Forms",
+        "spend": "5229.12",
+        "impressions": "234093",
+        "clicks": "3069",
+        "ctr": "1.311017",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "151"
+          },
+          {
+            "action_type": "link_click",
+            "value": "2587"
+          },
+          {
+            "action_type": "offsite_search_add_meta_leads",
+            "value": "151"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "92"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+            "value": "1"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "67"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "67"
+          },
+          {
+            "action_type": "onsite_conversion.total_messaging_connection",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "6"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "2711"
+          },
+          {
+            "action_type": "like",
+            "value": "1"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "119"
+          },
+          {
+            "action_type": "comment",
+            "value": "4"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "2712"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "125"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_first_reply",
+            "value": "2"
+          },
+          {
+            "action_type": "post",
+            "value": "14"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "9"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "4"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "9"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "86"
+          },
+          {
+            "action_type": "lead",
+            "value": "151"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "151"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_started_7d",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.lead_grouped",
+            "value": "151"
+          },
+          {
+            "action_type": "video_view",
+            "value": "5"
+          }
+        ],
+        "date_start": "2026-08-01",
+        "date_stop": "2026-08-31"
+      },
+      {
+        "campaign_name": "[Conversions] Old LP | Furnace Trade In & Cash For Clunkers  | TypeForm LP | 2026/1/8 - Copy",
+        "spend": "2580.79",
+        "impressions": "56177",
+        "clicks": "1171",
+        "ctr": "2.084483",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "25"
+          },
+          {
+            "action_type": "link_click",
+            "value": "930"
+          },
+          {
+            "action_type": "offsite_search_add_meta_leads",
+            "value": "25"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "34"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_block",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "2"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "1000"
+          },
+          {
+            "action_type": "like",
+            "value": "1"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "38"
+          },
+          {
+            "action_type": "comment",
+            "value": "1"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "1001"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "40"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "3"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "3"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "32"
+          },
+          {
+            "action_type": "lead",
+            "value": "25"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "25"
+          },
+          {
+            "action_type": "onsite_conversion.lead_grouped",
+            "value": "25"
+          },
+          {
+            "action_type": "video_view",
+            "value": "32"
+          }
+        ],
+        "date_start": "2026-08-01",
+        "date_stop": "2026-08-31"
+      }
+    ]
+  },
+  "Ficarros Collision": {
+    "act_id": "2698559333823670",
+    "sep_account": {},
+    "sep_campaigns": [],
+    "aug_account": {},
+    "aug_campaigns": []
+  },
+  "Higgins Hauling": {
+    "act_id": "1141826954733524",
+    "sep_account": {
+      "spend": "512.38",
+      "impressions": "44851",
+      "clicks": "534",
+      "cpc": "0.959513",
+      "cpm": "11.424049",
+      "ctr": "1.190609",
+      "actions": [
+        {
+          "action_type": "web_in_store_purchase",
+          "value": "1"
+        },
+        {
+          "action_type": "omni_purchase",
+          "value": "1"
+        },
+        {
+          "action_type": "link_click",
+          "value": "278"
+        },
+        {
+          "action_type": "offsite_purchase_add_20_s_calls",
+          "value": "1"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_purchase",
+          "value": "1"
+        },
+        {
+          "action_type": "post_reaction",
+          "value": "110"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+          "value": "3"
+        },
+        {
+          "action_type": "landing_page_view",
+          "value": "198"
+        },
+        {
+          "action_type": "omni_landing_page_view",
+          "value": "198"
+        },
+        {
+          "action_type": "onsite_conversion.total_messaging_connection",
+          "value": "6"
+        },
+        {
+          "action_type": "onsite_conversion.post_unlike",
+          "value": "2"
+        },
+        {
+          "action_type": "post_engagement",
+          "value": "401"
+        },
+        {
+          "action_type": "like",
+          "value": "2"
+        },
+        {
+          "action_type": "post_interaction_gross",
+          "value": "123"
+        },
+        {
+          "action_type": "comment",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_web_app_purchase",
+          "value": "1"
+        },
+        {
+          "action_type": "page_engagement",
+          "value": "403"
+        },
+        {
+          "action_type": "purchase",
+          "value": "1"
+        },
+        {
+          "action_type": "post_interaction_net",
+          "value": "125"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+          "value": "4"
+        },
+        {
+          "action_type": "post",
+          "value": "10"
+        },
+        {
+          "action_type": "onsite_conversion.post_save",
+          "value": "2"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_comment",
+          "value": "1"
+        },
+        {
+          "action_type": "web_app_in_store_purchase",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_save",
+          "value": "2"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_like",
+          "value": "108"
+        },
+        {
+          "action_type": "onsite_web_purchase",
+          "value": "1"
+        }
+      ],
+      "date_start": "2026-09-01",
+      "date_stop": "2026-09-30"
+    },
+    "sep_campaigns": [
+      {
+        "campaign_name": "New Leads Campaign",
+        "spend": "512.38",
+        "impressions": "44851",
+        "clicks": "534",
+        "ctr": "1.190609",
+        "actions": [
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "1"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "1"
+          },
+          {
+            "action_type": "link_click",
+            "value": "278"
+          },
+          {
+            "action_type": "offsite_purchase_add_20_s_calls",
+            "value": "1"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "1"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "110"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+            "value": "3"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "198"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "198"
+          },
+          {
+            "action_type": "onsite_conversion.total_messaging_connection",
+            "value": "6"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "2"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "401"
+          },
+          {
+            "action_type": "like",
+            "value": "2"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "123"
+          },
+          {
+            "action_type": "comment",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "1"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "403"
+          },
+          {
+            "action_type": "purchase",
+            "value": "1"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "125"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+            "value": "4"
+          },
+          {
+            "action_type": "post",
+            "value": "10"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "1"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "108"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "1"
+          }
+        ],
+        "date_start": "2026-09-01",
+        "date_stop": "2026-09-30"
+      }
+    ],
+    "aug_account": {
+      "spend": "440.72",
+      "impressions": "33815",
+      "clicks": "595",
+      "cpc": "0.740706",
+      "cpm": "13.033269",
+      "ctr": "1.759574",
+      "actions": [
+        {
+          "action_type": "link_click",
+          "value": "296"
+        },
+        {
+          "action_type": "post_reaction",
+          "value": "106"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+          "value": "1"
+        },
+        {
+          "action_type": "landing_page_view",
+          "value": "254"
+        },
+        {
+          "action_type": "omni_landing_page_view",
+          "value": "254"
+        },
+        {
+          "action_type": "onsite_conversion.total_messaging_connection",
+          "value": "2"
+        },
+        {
+          "action_type": "onsite_conversion.post_unlike",
+          "value": "1"
+        },
+        {
+          "action_type": "post_engagement",
+          "value": "426"
+        },
+        {
+          "action_type": "like",
+          "value": "6"
+        },
+        {
+          "action_type": "post_interaction_gross",
+          "value": "130"
+        },
+        {
+          "action_type": "page_engagement",
+          "value": "432"
+        },
+        {
+          "action_type": "post_interaction_net",
+          "value": "132"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+          "value": "2"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_first_reply",
+          "value": "1"
+        },
+        {
+          "action_type": "post",
+          "value": "20"
+        },
+        {
+          "action_type": "onsite_conversion.post_unsave",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_save",
+          "value": "4"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_save",
+          "value": "3"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_like",
+          "value": "105"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_started_7d",
+          "value": "1"
+        }
+      ],
+      "date_start": "2026-08-01",
+      "date_stop": "2026-08-31"
+    },
+    "aug_campaigns": [
+      {
+        "campaign_name": "New Leads Campaign",
+        "spend": "440.72",
+        "impressions": "33815",
+        "clicks": "595",
+        "ctr": "1.759574",
+        "actions": [
+          {
+            "action_type": "link_click",
+            "value": "296"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "106"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+            "value": "1"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "254"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "254"
+          },
+          {
+            "action_type": "onsite_conversion.total_messaging_connection",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "1"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "426"
+          },
+          {
+            "action_type": "like",
+            "value": "6"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "130"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "432"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "132"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_first_reply",
+            "value": "1"
+          },
+          {
+            "action_type": "post",
+            "value": "20"
+          },
+          {
+            "action_type": "onsite_conversion.post_unsave",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "4"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "3"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "105"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_started_7d",
+            "value": "1"
+          }
+        ],
+        "date_start": "2026-08-01",
+        "date_stop": "2026-08-31"
+      }
+    ]
+  },
+  "Waterproofing Pros": {
+    "act_id": "660415213082390",
+    "sep_account": {
+      "actions": [
+        {
+          "action_type": "link_click",
+          "value": "162"
+        },
+        {
+          "action_type": "post_reaction",
+          "value": "26"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+          "value": "1"
+        },
+        {
+          "action_type": "landing_page_view",
+          "value": "126"
+        },
+        {
+          "action_type": "onsite_web_lead",
+          "value": "1"
+        },
+        {
+          "action_type": "omni_landing_page_view",
+          "value": "126"
+        },
+        {
+          "action_type": "onsite_conversion.total_messaging_connection",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_unlike",
+          "value": "2"
+        },
+        {
+          "action_type": "post_engagement",
+          "value": "1618"
+        },
+        {
+          "action_type": "like",
+          "value": "1"
+        },
+        {
+          "action_type": "post_interaction_gross",
+          "value": "32"
+        },
+        {
+          "action_type": "comment",
+          "value": "1"
+        },
+        {
+          "action_type": "page_engagement",
+          "value": "1619"
+        },
+        {
+          "action_type": "post_interaction_net",
+          "value": "34"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_first_reply",
+          "value": "1"
+        },
+        {
+          "action_type": "post",
+          "value": "3"
+        },
+        {
+          "action_type": "onsite_conversion.post_save",
+          "value": "2"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_comment",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_save",
+          "value": "2"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_like",
+          "value": "24"
+        },
+        {
+          "action_type": "lead",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_started_7d",
+          "value": "1"
+        },
+        {
+          "action_type": "video_view",
+          "value": "1424"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_lead",
+          "value": "1"
+        },
+        {
+          "action_type": "offsite_lead_add_20_s_calls",
+          "value": "1"
+        }
+      ],
+      "cpc": "1.095947",
+      "cpm": "72.131052",
+      "ctr": "6.581618",
+      "date_start": "2026-09-01",
+      "date_stop": "2026-09-30",
+      "clicks": "227",
+      "impressions": "3449",
+      "spend": "248.78"
+    },
+    "sep_campaigns": [
+      {
+        "actions": [
+          {
+            "action_type": "link_click",
+            "value": "162"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "26"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+            "value": "1"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "126"
+          },
+          {
+            "action_type": "onsite_web_lead",
+            "value": "1"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "126"
+          },
+          {
+            "action_type": "onsite_conversion.total_messaging_connection",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "2"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "1618"
+          },
+          {
+            "action_type": "like",
+            "value": "1"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "32"
+          },
+          {
+            "action_type": "comment",
+            "value": "1"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "1619"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "34"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_first_reply",
+            "value": "1"
+          },
+          {
+            "action_type": "post",
+            "value": "3"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "24"
+          },
+          {
+            "action_type": "lead",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_started_7d",
+            "value": "1"
+          },
+          {
+            "action_type": "video_view",
+            "value": "1424"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_lead",
+            "value": "1"
+          },
+          {
+            "action_type": "offsite_lead_add_20_s_calls",
+            "value": "1"
+          }
+        ],
+        "ctr": "6.581618",
+        "date_start": "2026-09-01",
+        "date_stop": "2026-09-30",
+        "clicks": "227",
+        "impressions": "3449",
+        "spend": "248.78",
+        "campaign_name": "AS | TWP | Lead | Boosted"
+      }
+    ],
+    "aug_account": {},
+    "aug_campaigns": []
+  },
+  "Simply Solar": {
+    "act_id": "1150042562669852",
+    "sep_account": {
+      "spend": "4018.49",
+      "impressions": "65752",
+      "clicks": "1418",
+      "cpc": "2.833914",
+      "cpm": "61.11586",
+      "ctr": "2.156588",
+      "actions": [
+        {
+          "action_type": "offsite_complete_registration_add_meta_leads",
+          "value": "83"
+        },
+        {
+          "action_type": "link_click",
+          "value": "920"
+        },
+        {
+          "action_type": "offsite_search_add_meta_leads",
+          "value": "83"
+        },
+        {
+          "action_type": "post_reaction",
+          "value": "92"
+        },
+        {
+          "action_type": "landing_page_view",
+          "value": "268"
+        },
+        {
+          "action_type": "omni_landing_page_view",
+          "value": "268"
+        },
+        {
+          "action_type": "onsite_conversion.post_unlike",
+          "value": "13"
+        },
+        {
+          "action_type": "post_engagement",
+          "value": "9075"
+        },
+        {
+          "action_type": "like",
+          "value": "3"
+        },
+        {
+          "action_type": "post_interaction_gross",
+          "value": "106"
+        },
+        {
+          "action_type": "comment",
+          "value": "4"
+        },
+        {
+          "action_type": "page_engagement",
+          "value": "9078"
+        },
+        {
+          "action_type": "post_interaction_net",
+          "value": "119"
+        },
+        {
+          "action_type": "post",
+          "value": "7"
+        },
+        {
+          "action_type": "onsite_conversion.post_save",
+          "value": "3"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_comment",
+          "value": "4"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_save",
+          "value": "3"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_like",
+          "value": "79"
+        },
+        {
+          "action_type": "lead",
+          "value": "83"
+        },
+        {
+          "action_type": "offsite_content_view_add_meta_leads",
+          "value": "83"
+        },
+        {
+          "action_type": "onsite_conversion.lead_grouped",
+          "value": "83"
+        },
+        {
+          "action_type": "video_view",
+          "value": "8049"
+        }
+      ],
+      "date_start": "2026-09-01",
+      "date_stop": "2026-09-30"
+    },
+    "sep_campaigns": [
+      {
+        "campaign_name": "LGC3 - Free Roof Offer",
+        "spend": "2436.34",
+        "impressions": "39019",
+        "clicks": "833",
+        "ctr": "2.134857",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "64"
+          },
+          {
+            "action_type": "link_click",
+            "value": "471"
+          },
+          {
+            "action_type": "offsite_search_add_meta_leads",
+            "value": "64"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "69"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "31"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "31"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "11"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "8411"
+          },
+          {
+            "action_type": "like",
+            "value": "1"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "78"
+          },
+          {
+            "action_type": "comment",
+            "value": "2"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "8412"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "89"
+          },
+          {
+            "action_type": "post",
+            "value": "6"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "58"
+          },
+          {
+            "action_type": "lead",
+            "value": "64"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "64"
+          },
+          {
+            "action_type": "onsite_conversion.lead_grouped",
+            "value": "64"
+          },
+          {
+            "action_type": "video_view",
+            "value": "7862"
+          }
+        ],
+        "date_start": "2026-09-01",
+        "date_stop": "2026-09-30"
+      },
+      {
+        "campaign_name": "2026 ABO Conversion Campaign",
+        "spend": "378.25",
+        "impressions": "3842",
+        "clicks": "196",
+        "ctr": "5.10151",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "19"
+          },
+          {
+            "action_type": "link_click",
+            "value": "133"
+          },
+          {
+            "action_type": "offsite_search_add_meta_leads",
+            "value": "19"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "10"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "6"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "6"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "330"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "10"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "330"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "10"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "10"
+          },
+          {
+            "action_type": "lead",
+            "value": "19"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "19"
+          },
+          {
+            "action_type": "onsite_conversion.lead_grouped",
+            "value": "19"
+          },
+          {
+            "action_type": "video_view",
+            "value": "187"
+          }
+        ],
+        "date_start": "2026-09-01",
+        "date_stop": "2026-09-30"
+      },
+      {
+        "campaign_name": "AS | MSS | Lead | EVG",
+        "spend": "1203.9",
+        "impressions": "22891",
+        "clicks": "389",
+        "ctr": "1.699358",
+        "actions": [
+          {
+            "action_type": "link_click",
+            "value": "316"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "13"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "231"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "231"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "2"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "334"
+          },
+          {
+            "action_type": "like",
+            "value": "2"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "18"
+          },
+          {
+            "action_type": "comment",
+            "value": "2"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "336"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "20"
+          },
+          {
+            "action_type": "post",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "2"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "11"
+          }
+        ],
+        "date_start": "2026-09-01",
+        "date_stop": "2026-09-30"
+      }
+    ],
+    "aug_account": {
+      "spend": "5694.27",
+      "impressions": "109120",
+      "clicks": "2116",
+      "cpc": "2.691054",
+      "cpm": "52.183559",
+      "ctr": "1.93915",
+      "actions": [
+        {
+          "action_type": "offsite_complete_registration_add_meta_leads",
+          "value": "155"
+        },
+        {
+          "action_type": "link_click",
+          "value": "1268"
+        },
+        {
+          "action_type": "offsite_search_add_meta_leads",
+          "value": "155"
+        },
+        {
+          "action_type": "post_reaction",
+          "value": "211"
+        },
+        {
+          "action_type": "landing_page_view",
+          "value": "6"
+        },
+        {
+          "action_type": "omni_landing_page_view",
+          "value": "6"
+        },
+        {
+          "action_type": "onsite_conversion.post_unlike",
+          "value": "20"
+        },
+        {
+          "action_type": "post_engagement",
+          "value": "22443"
+        },
+        {
+          "action_type": "post_interaction_gross",
+          "value": "269"
+        },
+        {
+          "action_type": "comment",
+          "value": "11"
+        },
+        {
+          "action_type": "page_engagement",
+          "value": "22443"
+        },
+        {
+          "action_type": "post_interaction_net",
+          "value": "289"
+        },
+        {
+          "action_type": "post",
+          "value": "41"
+        },
+        {
+          "action_type": "onsite_conversion.post_save",
+          "value": "6"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_comment",
+          "value": "11"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_save",
+          "value": "6"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_like",
+          "value": "191"
+        },
+        {
+          "action_type": "lead",
+          "value": "155"
+        },
+        {
+          "action_type": "offsite_content_view_add_meta_leads",
+          "value": "155"
+        },
+        {
+          "action_type": "onsite_conversion.lead_grouped",
+          "value": "155"
+        },
+        {
+          "action_type": "video_view",
+          "value": "20906"
+        }
+      ],
+      "date_start": "2026-08-01",
+      "date_stop": "2026-08-31"
+    },
+    "aug_campaigns": [
+      {
+        "campaign_name": "LGC3 - Free Roof Offer",
+        "spend": "5560.05",
+        "impressions": "106187",
+        "clicks": "2069",
+        "ctr": "1.948449",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "148"
+          },
+          {
+            "action_type": "link_click",
+            "value": "1244"
+          },
+          {
+            "action_type": "offsite_search_add_meta_leads",
+            "value": "148"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "208"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "6"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "6"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "20"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "21949"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "265"
+          },
+          {
+            "action_type": "comment",
+            "value": "11"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "21949"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "285"
+          },
+          {
+            "action_type": "post",
+            "value": "40"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "6"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "11"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "6"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "188"
+          },
+          {
+            "action_type": "lead",
+            "value": "148"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "148"
+          },
+          {
+            "action_type": "onsite_conversion.lead_grouped",
+            "value": "148"
+          },
+          {
+            "action_type": "video_view",
+            "value": "20440"
+          }
+        ],
+        "date_start": "2026-08-01",
+        "date_stop": "2026-08-31"
+      },
+      {
+        "campaign_name": "LGC5 - Home Improvement Check",
+        "spend": "134.22",
+        "impressions": "2933",
+        "clicks": "47",
+        "ctr": "1.602455",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "7"
+          },
+          {
+            "action_type": "link_click",
+            "value": "24"
+          },
+          {
+            "action_type": "offsite_search_add_meta_leads",
+            "value": "7"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "3"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "494"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "4"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "494"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "4"
+          },
+          {
+            "action_type": "post",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "3"
+          },
+          {
+            "action_type": "lead",
+            "value": "7"
+          },
+          {
+            "action_type": "offsite_content_view_add_meta_leads",
+            "value": "7"
+          },
+          {
+            "action_type": "onsite_conversion.lead_grouped",
+            "value": "7"
+          },
+          {
+            "action_type": "video_view",
+            "value": "466"
+          }
+        ],
+        "date_start": "2026-08-01",
+        "date_stop": "2026-08-31"
+      }
+    ]
+  },
+  "RC Performance": {
+    "act_id": "3660693583978676",
+    "sep_account": {
+      "spend": "968.5",
+      "impressions": "52089",
+      "clicks": "493",
+      "cpc": "1.964503",
+      "cpm": "18.593177",
+      "ctr": "0.946457",
+      "actions": [
+        {
+          "action_type": "offsite_complete_registration_add_meta_leads",
+          "value": "5"
+        },
+        {
+          "action_type": "web_in_store_purchase",
+          "value": "9"
+        },
+        {
+          "action_type": "omni_purchase",
+          "value": "9"
+        },
+        {
+          "action_type": "link_click",
+          "value": "272"
+        },
+        {
+          "action_type": "omni_complete_registration",
+          "value": "5"
+        },
+        {
+          "action_type": "offsite_purchase_add_20_s_calls",
+          "value": "9"
+        },
+        {
+          "action_type": "add_to_cart",
+          "value": "57"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_purchase",
+          "value": "9"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_custom",
+          "value": "5"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_complete_registration",
+          "value": "5"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+          "value": "57"
+        },
+        {
+          "action_type": "post_reaction",
+          "value": "13"
+        },
+        {
+          "action_type": "offsite_complete_registration_add_20_s_calls",
+          "value": "5"
+        },
+        {
+          "action_type": "landing_page_view",
+          "value": "194"
+        },
+        {
+          "action_type": "omni_landing_page_view",
+          "value": "194"
+        },
+        {
+          "action_type": "onsite_conversion.total_messaging_connection",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_unlike",
+          "value": "2"
+        },
+        {
+          "action_type": "post_engagement",
+          "value": "294"
+        },
+        {
+          "action_type": "like",
+          "value": "5"
+        },
+        {
+          "action_type": "post_interaction_gross",
+          "value": "22"
+        },
+        {
+          "action_type": "onsite_web_app_purchase",
+          "value": "9"
+        },
+        {
+          "action_type": "page_engagement",
+          "value": "299"
+        },
+        {
+          "action_type": "purchase",
+          "value": "9"
+        },
+        {
+          "action_type": "complete_registration",
+          "value": "5"
+        },
+        {
+          "action_type": "onsite_web_add_to_cart",
+          "value": "57"
+        },
+        {
+          "action_type": "post_interaction_net",
+          "value": "25"
+        },
+        {
+          "action_type": "post_uncomment",
+          "value": "1"
+        },
+        {
+          "action_type": "post",
+          "value": "5"
+        },
+        {
+          "action_type": "onsite_conversion.post_save",
+          "value": "4"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_comment",
+          "value": "1"
+        },
+        {
+          "action_type": "web_app_in_store_purchase",
+          "value": "9"
+        },
+        {
+          "action_type": "onsite_web_app_add_to_cart",
+          "value": "57"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_save",
+          "value": "4"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_like",
+          "value": "11"
+        },
+        {
+          "action_type": "onsite_web_purchase",
+          "value": "9"
+        },
+        {
+          "action_type": "onsite_conversion.messaging_conversation_started_7d",
+          "value": "1"
+        },
+        {
+          "action_type": "offsite_add_to_cart_add_20_s_calls",
+          "value": "57"
+        },
+        {
+          "action_type": "omni_add_to_cart",
+          "value": "57"
+        }
+      ],
+      "date_start": "2026-09-01",
+      "date_stop": "2026-09-30"
+    },
+    "sep_campaigns": [
+      {
+        "campaign_name": "AS | Meta | Sales | Retargeting",
+        "spend": "968.5",
+        "impressions": "52089",
+        "clicks": "493",
+        "ctr": "0.946457",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "5"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "9"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "9"
+          },
+          {
+            "action_type": "link_click",
+            "value": "272"
+          },
+          {
+            "action_type": "omni_complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "offsite_purchase_add_20_s_calls",
+            "value": "9"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "57"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "9"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_custom",
+            "value": "5"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "57"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "13"
+          },
+          {
+            "action_type": "offsite_complete_registration_add_20_s_calls",
+            "value": "5"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "194"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "194"
+          },
+          {
+            "action_type": "onsite_conversion.total_messaging_connection",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "2"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "294"
+          },
+          {
+            "action_type": "like",
+            "value": "5"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "22"
+          },
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "9"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "299"
+          },
+          {
+            "action_type": "purchase",
+            "value": "9"
+          },
+          {
+            "action_type": "complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "57"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "25"
+          },
+          {
+            "action_type": "post_uncomment",
+            "value": "1"
+          },
+          {
+            "action_type": "post",
+            "value": "5"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "4"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_comment",
+            "value": "1"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "9"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "57"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "4"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "11"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "9"
+          },
+          {
+            "action_type": "onsite_conversion.messaging_conversation_started_7d",
+            "value": "1"
+          },
+          {
+            "action_type": "offsite_add_to_cart_add_20_s_calls",
+            "value": "57"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "57"
+          }
+        ],
+        "date_start": "2026-09-01",
+        "date_stop": "2026-09-30"
+      }
+    ],
+    "aug_account": {
+      "spend": "1029.1",
+      "impressions": "69003",
+      "clicks": "626",
+      "cpc": "1.64393",
+      "cpm": "14.913844",
+      "ctr": "0.907207",
+      "actions": [
+        {
+          "action_type": "offsite_complete_registration_add_meta_leads",
+          "value": "5"
+        },
+        {
+          "action_type": "web_in_store_purchase",
+          "value": "18"
+        },
+        {
+          "action_type": "omni_purchase",
+          "value": "18"
+        },
+        {
+          "action_type": "link_click",
+          "value": "334"
+        },
+        {
+          "action_type": "omni_complete_registration",
+          "value": "5"
+        },
+        {
+          "action_type": "offsite_purchase_add_20_s_calls",
+          "value": "18"
+        },
+        {
+          "action_type": "add_to_cart",
+          "value": "93"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_purchase",
+          "value": "18"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_custom",
+          "value": "5"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_complete_registration",
+          "value": "5"
+        },
+        {
+          "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+          "value": "93"
+        },
+        {
+          "action_type": "post_reaction",
+          "value": "21"
+        },
+        {
+          "action_type": "offsite_complete_registration_add_20_s_calls",
+          "value": "5"
+        },
+        {
+          "action_type": "landing_page_view",
+          "value": "250"
+        },
+        {
+          "action_type": "omni_landing_page_view",
+          "value": "250"
+        },
+        {
+          "action_type": "onsite_conversion.post_unlike",
+          "value": "4"
+        },
+        {
+          "action_type": "post_engagement",
+          "value": "356"
+        },
+        {
+          "action_type": "like",
+          "value": "7"
+        },
+        {
+          "action_type": "post_interaction_gross",
+          "value": "22"
+        },
+        {
+          "action_type": "onsite_web_app_purchase",
+          "value": "18"
+        },
+        {
+          "action_type": "page_engagement",
+          "value": "363"
+        },
+        {
+          "action_type": "purchase",
+          "value": "18"
+        },
+        {
+          "action_type": "complete_registration",
+          "value": "5"
+        },
+        {
+          "action_type": "onsite_web_add_to_cart",
+          "value": "93"
+        },
+        {
+          "action_type": "post_interaction_net",
+          "value": "26"
+        },
+        {
+          "action_type": "onsite_conversion.post_save",
+          "value": "1"
+        },
+        {
+          "action_type": "web_app_in_store_purchase",
+          "value": "18"
+        },
+        {
+          "action_type": "onsite_web_app_add_to_cart",
+          "value": "93"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_save",
+          "value": "1"
+        },
+        {
+          "action_type": "onsite_conversion.post_net_like",
+          "value": "17"
+        },
+        {
+          "action_type": "onsite_web_purchase",
+          "value": "18"
+        },
+        {
+          "action_type": "offsite_add_to_cart_add_20_s_calls",
+          "value": "93"
+        },
+        {
+          "action_type": "omni_add_to_cart",
+          "value": "93"
+        }
+      ],
+      "date_start": "2026-08-01",
+      "date_stop": "2026-08-31"
+    },
+    "aug_campaigns": [
+      {
+        "campaign_name": "AS | Meta | Sales | Retargeting",
+        "spend": "1029.1",
+        "impressions": "69003",
+        "clicks": "626",
+        "ctr": "0.907207",
+        "actions": [
+          {
+            "action_type": "offsite_complete_registration_add_meta_leads",
+            "value": "5"
+          },
+          {
+            "action_type": "web_in_store_purchase",
+            "value": "18"
+          },
+          {
+            "action_type": "omni_purchase",
+            "value": "18"
+          },
+          {
+            "action_type": "link_click",
+            "value": "334"
+          },
+          {
+            "action_type": "omni_complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "offsite_purchase_add_20_s_calls",
+            "value": "18"
+          },
+          {
+            "action_type": "add_to_cart",
+            "value": "93"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_purchase",
+            "value": "18"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_custom",
+            "value": "5"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+            "value": "93"
+          },
+          {
+            "action_type": "post_reaction",
+            "value": "21"
+          },
+          {
+            "action_type": "offsite_complete_registration_add_20_s_calls",
+            "value": "5"
+          },
+          {
+            "action_type": "landing_page_view",
+            "value": "250"
+          },
+          {
+            "action_type": "omni_landing_page_view",
+            "value": "250"
+          },
+          {
+            "action_type": "onsite_conversion.post_unlike",
+            "value": "4"
+          },
+          {
+            "action_type": "post_engagement",
+            "value": "356"
+          },
+          {
+            "action_type": "like",
+            "value": "7"
+          },
+          {
+            "action_type": "post_interaction_gross",
+            "value": "22"
+          },
+          {
+            "action_type": "onsite_web_app_purchase",
+            "value": "18"
+          },
+          {
+            "action_type": "page_engagement",
+            "value": "363"
+          },
+          {
+            "action_type": "purchase",
+            "value": "18"
+          },
+          {
+            "action_type": "complete_registration",
+            "value": "5"
+          },
+          {
+            "action_type": "onsite_web_add_to_cart",
+            "value": "93"
+          },
+          {
+            "action_type": "post_interaction_net",
+            "value": "26"
+          },
+          {
+            "action_type": "onsite_conversion.post_save",
+            "value": "1"
+          },
+          {
+            "action_type": "web_app_in_store_purchase",
+            "value": "18"
+          },
+          {
+            "action_type": "onsite_web_app_add_to_cart",
+            "value": "93"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_save",
+            "value": "1"
+          },
+          {
+            "action_type": "onsite_conversion.post_net_like",
+            "value": "17"
+          },
+          {
+            "action_type": "onsite_web_purchase",
+            "value": "18"
+          },
+          {
+            "action_type": "offsite_add_to_cart_add_20_s_calls",
+            "value": "93"
+          },
+          {
+            "action_type": "omni_add_to_cart",
+            "value": "93"
+          }
+        ],
+        "date_start": "2026-08-01",
+        "date_stop": "2026-08-31"
+      }
+    ]
+  },
+  "Station Athletics": {
+    "act_id": "2496854543818716",
+    "sep_account": {},
+    "sep_campaigns": [],
+    "aug_account": {},
+    "aug_campaigns": []
+  }
+}
