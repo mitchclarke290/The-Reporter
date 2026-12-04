@@ -1,1 +1,0 @@
-[reporter/sessions/reporter/9a47f7cd-4a92-4902-af3d-64c961646d1c#L2047] Assistant: @Mitchell Biweekly recap cycle (Nov 27, 2026). Report window: Nov 13–26, compared against Oct 30–Nov 12. Please update the client sheet and reply here when it's current: https://docs.google.com/spreadsheets/d/1wz-FbmeWVHsGyDL95Xf2qpIWgKhgHkexgPN_xLb4y9g/edit?gi
